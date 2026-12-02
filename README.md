@@ -18,10 +18,26 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 10. Run the Django development server and perform all CRUD operations through the web browser.
 
 ## PROGRAM
+To develop a Student Management System using Django framework.
+
+The application performs the following operations:
+
+Create – Add new student details.
+
+Read – Display student records.
+
+Update – Edit existing student details.
+
+Delete – Remove student records.
+
+The application uses Django Models, Forms, Views, Templates and SQLite database to perform CRUD operations.
 
 
 
 ## OUTPUT
+<img width="1891" height="910" alt="Screenshot 2026-12-02 194542" src="https://github.com/user-attachments/assets/606bada8-721a-4325-b5d9-1e5eb7f41b28" />
+
+<img width="956" height="877" alt="Screenshot 2026-12-02 194614" src="https://github.com/user-attachments/assets/cef2703c-9219-45fb-ac21-c995a4f3ae14" />
 
 
 
